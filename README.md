@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> Please use the [native SHA-256 continuation](https://github.com/nikiminchev/modular-water-filtration-sha256) for future work. This original SHA-1 repository remains available with its original history, branches, tags, issues and discussions.
+
 # Modular Water Filtration
 
 An independent research initiative exploring when modular water filtration and treatment can provide a demonstrable public benefit at reasonable lifecycle cost.
